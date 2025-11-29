@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  min-height: 100vh;
+}
+
+.page {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.gradient1 {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+}
+
+.gradient2 {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.gradient3 {
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+}
+
+.gradient4 {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.content-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+.btn {
+  background-color: #ffdd00;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffaa00;
+  color: white;
+  transform: scale(1.05);
+}
+
+input, select {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  width: 80%;
+  font-size: 1rem;
+}
